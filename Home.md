@@ -19,22 +19,23 @@ any sites from these links
 
 I’m attaching two images to give you an idea
 ![all branches list](https://github.com/MozumderHasan/about_me/blob/main/git%20assignment%20%20images/all%20branch%20commit.png?raw=true)
-![after delete branch](https://github.com/MozumderHasan/about_me/blob/main/git%20assignment%20%20images/after%20branch%20delete.png)
+![after branch delete](https://github.com/MozumderHasan/about_me/blob/main/git%20assignment%20%20images/after%20delete%20branch.png?raw=true)
+
 ● Now create a git repository
 
 ● Initially main/master branch should have no files other than
 README.md file.
-● Create separate branches for each directories or file type.
-For example, as the images shown above, for image on left,
+● Create separate branches for each directory or file type.
+For example, as the images are shown above, for image on left,
 branches would be
 — main/master
-— html (file type)
+— HTML (file type)
 — text (file type)
 — assets (directory)
 — images (directory)
 For image on right, branches would be
 — main/master
-— html (file type)
+— HTML (file type)
 — css (directory)
 — images (directory)
 — js (directory)
